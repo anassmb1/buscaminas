@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscaminas</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <h1>Buscaminas</h1>
+    <section>
+        <div>
+            <h4>Objetivo del juego</h4>
+            <p>Tu misión es descubrir todas las celdas del tablero que <b>no</b> contienen minas. El juego termina si logras revelar todas las zonas seguras o si, por accidente, detonas una mina.</p>
+        </div>
+         <div>
+            <h4>Como jugar</h4>
+            <ul>
+                <li><b>Revelar una celda:</b> Haz clic izquierdo sobre cualquier casilla.<ul>
+                    <li>Si aparece un número, este indica cuántas minas hay en las 8 celdas adyacentes.</li>
+                    <li>Si la celda está vacía (valor 0), se abrirá automáticamente un área despejada para ayudarte.</li>
+                    <li>Si encuentras una mina, el juego termina inmediatamente.</li>
+                </ul></li>
+                <li><b>Marcar minas:</b> Haz clic derecho para colocar una bandera 🚩 en las casillas donde sospeches que hay una   mina. Esto evitará que las abras por error.</li>
+                <li><b>Victoria:</b> Ganas cuando el único terreno que queda sin revelar es aquel donde se esconden las minas.</li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <form>
+            <label for="tamaño">Tamaño</label>
+            <select id="tamaño">
+                <option value="8">Principiante (8x8)</option>
+                <option value="16">Intermedio (16x16)</option>
+                <option value="22">Experto (22x22)</option>
+            </select>
+            <label for="dificultad">Dificultad</label>
+            <select id="dificultad">
+                <option value="10">Fácil (10% minas)</option>
+                <option value="15">Intermedio (15% minas)</option>
+                <option value="20">Experto (20% minas)</option>
+            </select>
+            <button id="jugar">Jugar</button>
+        </form>
+    </section>
+    <section class="juego">
+        <div id="contadorBanderas">🚩:-</div>
+        <div id="mensaje"></div>
+        <div id="tablero"></div>
+    </section>
+    <script src="./js/logicaJuego.js"></script>
+</body>
